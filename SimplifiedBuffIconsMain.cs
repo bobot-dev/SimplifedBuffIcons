@@ -264,7 +264,7 @@ namespace SimplifiedBuffIcons
 
         void ExportTexture(Sprite sprite, Color color, string buffName, bool baseIcon)
         {
-            
+            //return;
             Texture2D duplicateTexture(Texture2D source)
             {
                 var renderTex = RenderTexture.GetTemporary(

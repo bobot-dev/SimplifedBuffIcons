@@ -70,7 +70,7 @@ MonoBehaviour:
   StagingPaths:
   - <ManifestPluginStaging>
   Author: Bobot
-  Name: SimplifedBuffIcons
+  Name: SimplifiedBuffIcons
   Description: Makes some of the newer buff icons less noisy and more in line with
     the pre sots ones.
   Version: 1.0.0
