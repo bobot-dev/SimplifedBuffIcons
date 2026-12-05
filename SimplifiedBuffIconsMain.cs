@@ -1,4 +1,3 @@
-using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Reflection;
@@ -8,7 +7,6 @@ using RoR2.ContentManagement;
 using RoR2BepInExPack.GameAssetPathsBetter;
 using UnityEngine;
 using UnityEngine.AddressableAssets;
-using UnityEngine.Experimental.Rendering;
 using Path = System.IO.Path;
 
 [assembly: HG.Reflection.SearchableAttribute.OptIn]
@@ -121,7 +119,7 @@ namespace SimplifiedBuffIcons
             ReplaceIcon(DLC2Content.Buffs.HealAndReviveRegenBuff, "36EB3F");
             ReplaceIcon(DLC2Content.Buffs.FreeUnlocks, "fcff86");
             
-            ReplaceIcon(DLC3Content.Buffs.CritChanceAndDamage, "4afcff");
+            ReplaceIcon(DLC3Content.Buffs.CritChanceAndDamage, "216F87");
             ReplaceIcon(DLC3Content.Buffs.SharedSufferingStockEmpty, cooldownColour, "texSharedSufferingStockIcon");
             
             ReplaceIcon(DLC3Content.Buffs.StimShot, "c8f34d");
