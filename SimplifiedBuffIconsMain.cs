@@ -122,7 +122,6 @@ namespace SimplifiedBuffIcons
             ReplaceIcon(DLC2Content.Buffs.FreeUnlocks, "fcff86");
             
             ReplaceIcon(DLC3Content.Buffs.CritChanceAndDamage, "4afcff");
-            //ReplaceIcon(DLC3Content.Buffs.SharedSufferingStock, "42bbb5");
             ReplaceIcon(DLC3Content.Buffs.SharedSufferingStockEmpty, cooldownColour, "texSharedSufferingStockIcon");
             
             ReplaceIcon(DLC3Content.Buffs.StimShot, "c8f34d");
@@ -242,12 +241,15 @@ namespace SimplifiedBuffIcons
         
         void ReplaceIcon(BuffDef buff, Sprite newIcon, Color colour, bool changeColour)
         {
+            ExportTexture(buff.iconSprite, buff.buffColor, buff.name, true);
+            
             buffsToGive.Add(buff);
             
             if (changeColour)
                 buff.buffColor = colour;
             
             buff.iconSprite = newIcon;
+            ExportTexture(newIcon, buff.buffColor, buff.name, false);
         }
 
 
