@@ -135,8 +135,17 @@ namespace SimplifiedBuffIcons
             
             ReplaceIcon(stupidSpurBuff, "9E9E9E", "texJumpDamageStrikeChargedIcon");
             
-            stupidSpurBuff.iconOverrides[0].iconOverride = mainBundle.LoadAsset<Sprite>("texJumpDamageStrikeChargedIcon");
-            stupidSpurBuff.iconOverrides[0].colorOverride = spurColour;
+            
+
+            var overrideIcons = stupidSpurBuff.iconOverrides[0];
+            
+            ExportTexture(overrideIcons.iconOverride, stupidSpurBuff.buffColor, $"{stupidSpurBuff.name}Override", true);
+            
+            
+            overrideIcons.iconOverride = mainBundle.LoadAsset<Sprite>("texJumpDamageStrikeChargedIcon");
+            overrideIcons.colorOverride = spurColour;
+            
+            ExportTexture(overrideIcons.iconOverride, spurColour, $"{stupidSpurBuff.name}Override", false);
             
             ReplaceIcon(DLC4Content.Buffs.RechargeableExtraJump, jumpColour);
             ReplaceIcon(DLC4Content.Buffs.RechargeableExtraJumpCounter, jumpColour);
