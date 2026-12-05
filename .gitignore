@@ -12,6 +12,8 @@
 /[Uu]ser[Ss]ettings/
 *.log
 
+
+*Icons/*.meta
 *DontExport/*
 *.kra
 *.kra~
